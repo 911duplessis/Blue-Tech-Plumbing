@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIRB Plumber Fourways, Bryanston &amp; Sandton | Blue Tech Plumbing (Concept)</title>
+<meta name="description" content="Concept: PIRB-registered plumbing, solar geyser COCs, JoJo tank and borehole backup systems in Chartwell, Fourways, Bryanston and Sandton. WhatsApp a photo for a quote.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f3efe6; --ink:#0b1f33; --ink2:#16314d; --copper:#c8642a; --copper-d:#a34c19;
+  --water:#2fa4c7; --line:rgba(11,31,51,.14); --ok:#2e7d5b;
+  --display:'Bricolage Grotesque',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:17px/1.55 var(--display);
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:32px 32px;background-attachment:fixed}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.mono{font-family:var(--mono);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}
+.concept{background:var(--copper);color:#fff;text-align:center;padding:7px 12px}
+header.nav{background:var(--ink);color:#fff;position:sticky;top:0;z-index:20}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font-weight:800;font-size:1.25rem;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:26px;height:26px;border:3px solid var(--water);border-radius:50% 50% 50% 0;transform:rotate(-45deg);display:block}
+.nav nav{display:flex;gap:22px}.nav nav a{text-decoration:none;opacity:.8;font-size:.95rem}.nav nav a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;font:600 1rem var(--display);text-decoration:none;border:2px solid var(--ink);background:var(--copper);color:#fff;border-color:var(--copper);cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.sm{padding:9px 14px;font-size:.9rem}
+.nav .btn{border-color:var(--copper)}
+/* hero */
+.hero{padding:64px 0 40px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.eyebrow{color:var(--copper-d);margin-bottom:14px}
+h1{font-size:clamp(2.2rem,4.6vw,3.9rem);line-height:1.02;font-weight:800;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--copper);background:linear-gradient(transparent 62%,rgba(47,164,199,.28) 0)}
+.hero p.lead{font-size:1.15rem;margin:20px 0 28px;max-width:34em;color:var(--ink2)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero small{display:block;margin-top:14px;color:#4a5d70}
+.diagram{background:var(--ink);color:#fff;padding:18px;position:relative;box-shadow:10px 10px 0 var(--water)}
+.diagram .tag{position:absolute;top:10px;right:14px;color:var(--water)}
+.diagram svg{width:100%;height:auto;display:block}
+.flow{stroke-dasharray:8 10;animation:flow 1.2s linear infinite}
+.flow.slow{animation-duration:2.4s}
+@keyframes flow{to{stroke-dashoffset:-36}}
+.needle{transform-origin:60px 60px;animation:sweep 5s ease-in-out infinite alternate}
+@keyframes sweep{from{transform:rotate(-38deg)}to{transform:rotate(30deg)}}
+@media (prefers-reduced-motion:reduce){.flow,.needle{animation:none}}
+/* spec plate */
+.plate{background:var(--ink);color:#fff;margin:34px 0 0}
+.plate .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.plate div{padding:18px 16px;border-left:1px solid rgba(255,255,255,.18)}
+.plate div:first-child{border-left:0}
+.plate b{display:block;color:var(--water);font:600 .72rem var(--mono);letter-spacing:.08em;margin-bottom:4px}
+.plate span{font-weight:600}
+.plate small{display:block;font:400 .7rem var(--mono);opacity:.55;margin-top:3px}
+section{padding:72px 0}
+h2{font-size:clamp(1.7rem,3vw,2.5rem);line-height:1.08;font-weight:800;letter-spacing:-.015em;max-width:20em}
+.sub{max-width:40em;color:var(--ink2);margin:12px 0 34px}
+/* sheets */
+.sheets{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.sheet{background:#fffdf8;border:2px solid var(--ink);padding:24px 24px 22px;position:relative;transition:transform .2s}
+.sheet:hover{transform:translateY(-4px)}
+.sheet .no{position:absolute;top:0;right:0;background:var(--ink);color:#fff;padding:4px 10px}
+.sheet h3{font-size:1.35rem;margin:16px 0 8px;max-width:15em;line-height:1.15}
+.sheet ul{padding-left:18px;margin:10px 0 16px;color:var(--ink2)}
+.sheet a.more{font-weight:600;color:var(--copper-d)}
+.sheet.feature{background:var(--ink);color:#fff}
+.sheet.feature ul{color:#cfe0ee}.sheet.feature a.more{color:var(--water)}.sheet.feature .no{background:var(--copper)}
+/* planner */
+.planner{background:var(--ink);color:#fff}
+.planner h2{color:#fff}.planner .sub{color:#b9cde0}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.ctl{display:grid;gap:22px}
+.ctl label{display:block;font:600 .75rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--water);margin-bottom:6px}
+.ctl output{font-weight:800;font-size:1.6rem;display:block;margin-bottom:4px}
+input[type=range]{width:100%;accent-color:var(--copper)}
+.result{background:var(--paper);color:var(--ink);padding:24px;border:2px solid var(--water)}
+.tankviz{height:150px;border:3px solid var(--ink);position:relative;background:#fff;overflow:hidden;margin:12px 0}
+.tankviz i{position:absolute;left:0;right:0;bottom:0;background:var(--water);height:60%;transition:height .5s}
+.tankviz span{position:absolute;inset:0;display:grid;place-items:center;font-weight:800;font-size:2rem;mix-blend-mode:difference;color:#fff}
+.result h3{font-size:1.15rem}
+.result p{font-size:.95rem;color:var(--ink2);margin-top:8px}
+.result .fine{font:400 .7rem var(--mono);color:#5d6f80;margin-top:12px}
+/* COC */
+.coc{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.check{list-style:none;padding:0;display:grid;gap:10px}
+.check li{background:#fffdf8;border:1px solid var(--ink);padding:12px 14px 12px 44px;position:relative}
+.check li::before{content:"✓";position:absolute;left:14px;top:11px;color:var(--ok);font-weight:800}
+.note{border-left:4px solid var(--copper);padding:12px 16px;background:rgba(200,100,42,.09);margin-top:18px;font-size:.95rem}
+/* lines map */
+.lines{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:2px solid var(--ink);background:#fffdf8}
+.stop{padding:22px 20px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;position:relative;transition:background .15s}
+.stop:hover{background:var(--water);color:#fff}
+.stop b{display:block;font-size:1.2rem}
+.stop span{font-size:.88rem;opacity:.8;display:block;margin-top:4px}
+.stop .dot{position:absolute;top:22px;right:20px;width:14px;height:14px;border-radius:50%;border:3px solid var(--copper);background:#fff}
+.stop.hq .dot{background:var(--copper)}
+/* faq */
+details{border-bottom:1px solid var(--ink);padding:16px 0}
+summary{font-weight:600;font-size:1.1rem;cursor:pointer}
+details p{margin-top:10px;color:var(--ink2);max-width:46em}
+/* footer */
+footer{background:var(--ink);color:#cfe0ee;padding:44px 0 90px}
+footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:30px}
+footer h4{color:#fff;margin-bottom:8px}
+footer a{color:var(--water)}
+.legal{margin-top:28px;font:400 .72rem var(--mono);opacity:.6;max-width:70em}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;background:var(--ink);padding:10px;gap:8px}
+.sticky .btn{flex:1;justify-content:center;padding:12px}
+@media(max-width:860px){
+  .hero .wrap,.pgrid,.coc,footer .wrap{grid-template-columns:1fr}
+  .sheets{grid-template-columns:1fr}.lines{grid-template-columns:1fr 1fr}
+  .plate .wrap{grid-template-columns:1fr 1fr}.nav nav{display:none}
+  .sticky{display:flex}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Plumber",
+  "@id":"https://www.example.co.za/#business",
+  "name":"Blue Tech Plumbing (Pty) Ltd",
+  "description":"Plumbing and drain specialists in Johannesburg North: solar geyser installations, JoJo tank and borehole integration, leak detection, burst pipes and 24/7 emergency drain unblocking.",
+  "url":"https://www.example.co.za/",
+  "telephone":"+27717784875",
+  "image":"https://www.example.co.za/img/blue-tech-plumbing.jpg",
+  "priceRange":"$$",
+  "address":{"@type":"PostalAddress","streetAddress":"180 Longleat Ave","addressLocality":"Chartwell, Fourways","addressRegion":"Gauteng","addressCountry":"ZA"},
+  "geo":{"@type":"GeoCoordinates","latitude":-25.976,"longitude":27.999},
+  "hasMap":"https://maps.google.com/?cid=REPLACE_WITH_GBP_CID",
+  "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}],
+  "areaServed":[
+    {"@type":"Place","name":"Chartwell"},{"@type":"Place","name":"Fourways"},{"@type":"Place","name":"Broadacres"},
+    {"@type":"Place","name":"Dainfern"},{"@type":"Place","name":"Bryanston"},{"@type":"Place","name":"Sandton"}],
+  "knowsAbout":["Solar geyser installation","Plumbing certificate of compliance","JoJo tank installation","Borehole to house plumbing","Leak detection","Drain unblocking"],
+  "hasOfferCatalog":{"@type":"OfferCatalog","name":"Plumbing services","itemListElement":[
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"JoJo tank and borehole-to-home integration"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Solar geyser installation and compliance certificate"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"Non-invasive leak detection and burst pipe repair"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"24/7 emergency drain unblocking"}}]},
+  "sameAs":["https://www.google.com/maps?cid=REPLACE_WITH_GBP_CID"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+   {"@type":"Question","name":"Do I need a plumbing certificate of compliance for my geyser?","acceptedAnswer":{"@type":"Answer","text":"Many insurers expect geyser work to comply with SANS 10254 and be signed off by a PIRB-registered plumber. Ask your insurer, and ask your plumber for a certificate per geyser."}},
+   {"@type":"Question","name":"Can I connect a borehole to my house plumbing in Johannesburg?","acceptedAnswer":{"@type":"Answer","text":"Yes, but the City of Johannesburg has rules on borehole consent and requires a backflow preventer so borehole water cannot contaminate the municipal supply. A registered plumber should do the tie-in."}},
+   {"@type":"Question","name":"How big a JoJo tank do I need for water outages?","acceptedAnswer":{"@type":"Answer","text":"A rough rule is about 100 litres per person per day for essential use, multiplied by the number of outage days you want to cover. Use the planner on this page."}}
+  ]}
+</script>
+</head>
+<body>
+
+<div class="concept mono">Concept for demonstration only. Not published or represented as an official Blue Tech Plumbing website.</div>
+
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#top"><i></i>Blue Tech Plumbing</a>
+  <nav>
+    <a href="#services">Services</a><a href="#planner">Tank planner</a><a href="#coc">Certificates</a><a href="#areas">Areas</a><a href="#faq">FAQ</a>
+  </nav>
+  <a class="btn sm" href="tel:+27717784875">Call 071 778 4875</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <p class="eyebrow mono">Chartwell &middot; Fourways &middot; Bryanston &middot; Sandton</p>
+    <h1>When the municipal tap runs dry, <em>your house shouldn't.</em></h1>
+    <p class="lead">PIRB-registered plumbing, solar geyser COCs and municipal backup water systems: JoJo tanks, pressure pumps and borehole tie-ins, installed neatly, with the trenching put back the way we found it.</p>
+    <div class="cta">
+      <a class="btn" href="https://wa.me/27717784875?text=Hi%20Blue%20Tech%2C%20I%27d%20like%20a%20quote.%20Photos%20attached.%20Suburb%3A%20" id="wa">WhatsApp a photo for a quote</a>
+      <a class="btn ghost" href="tel:+27717784875">24/7 emergency call-out</a>
+    </div>
+    <small>Send two photos (the problem + the wider area) and we can usually scope it before we drive out.</small>
+  </div>
+  <div class="diagram" aria-label="Diagram: municipal main feeding a JoJo tank, pump and house">
+    <span class="tag mono">Fig. 1 &middot; Backup loop</span>
+    <svg viewBox="0 0 440 330" role="img" aria-label="Water flows from municipal main into a tank, through a pump into the house">
+      <g fill="none" stroke-linecap="round">
+        <path d="M10 70H120" stroke="#6b819a" stroke-width="10"/><path class="flow slow" d="M10 70H120" stroke="#2fa4c7" stroke-width="3"/>
+        <path d="M120 70V170H200" stroke="#6b819a" stroke-width="10"/><path class="flow" d="M120 70V170H200" stroke="#2fa4c7" stroke-width="3"/>
+        <path d="M280 170H330" stroke="#c8642a" stroke-width="10"/><path class="flow" d="M280 170H330" stroke="#fff" stroke-width="3"/>
+        <path d="M60 300V240H200" stroke="#6b819a" stroke-width="10" stroke-dasharray="2 0"/><path class="flow slow" d="M60 300V240H200" stroke="#2fa4c7" stroke-width="3"/>
+      </g>
+      <text x="14" y="52" fill="#9db4cb" font-family="JetBrains Mono" font-size="11">MUNICIPAL MAIN</text>
+      <text x="14" y="322" fill="#9db4cb" font-family="JetBrains Mono" font-size="11">BOREHOLE</text>
+      <rect x="200" y="140" width="80" height="120" fill="#16314d" stroke="#2fa4c7" stroke-width="3"/>
+      <rect x="203" y="190" width="74" height="67" fill="#2fa4c7" opacity=".8"/>
+      <text x="209" y="170" fill="#fff" font-family="JetBrains Mono" font-size="11">JOJO TANK</text>
+      <circle cx="300" cy="240" r="22" fill="#c8642a"/><text x="286" y="244" fill="#fff" font-family="JetBrains Mono" font-size="10">PUMP</text>
+      <path d="M300 218V170" stroke="#c8642a" stroke-width="10" fill="none"/>
+      <path d="M330 150h60l30 28v62h-90z" fill="#fff"/><path d="M322 152l68-52 68 52z" transform="translate(-30 0)" fill="#c8642a"/>
+      <text x="345" y="205" fill="#0b1f33" font-family="JetBrains Mono" font-size="11">HOME</text>
+      <g transform="translate(200 8) scale(.62)">
+        <circle cx="60" cy="60" r="52" fill="#0b1f33" stroke="#fff" stroke-width="4"/>
+        <path d="M18 78A46 46 0 0 1 102 78" fill="none" stroke="#2fa4c7" stroke-width="6"/>
+        <path d="M82 28A46 46 0 0 1 102 78" fill="none" stroke="#c8642a" stroke-width="6"/>
+        <line class="needle" x1="60" y1="60" x2="60" y2="22" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="60" cy="60" r="6" fill="#fff"/>
+        <text x="36" y="102" fill="#9db4cb" font-family="JetBrains Mono" font-size="12">BAR</text>
+      </g>
+    </svg>
+  </div>
+</div></section>
+
+<div class="plate"><div class="wrap">
+  <div><b>REGISTRATION</b><span>PIRB &amp; IOPSA</span><small>verify before launch</small></div>
+  <div><b>STANDARDS</b><span>SANS 10252 / 10254</span><small>verify before launch</small></div>
+  <div><b>SIGN-OFF</b><span>Geyser COC per unit</span><small>scope to be confirmed</small></div>
+  <div><b>CUSTOMER RATING</b><span>5.0&#9733; on Google</span><small>show live count + link</small></div>
+</div></div>
+
+<section id="services"><div class="wrap">
+  <p class="eyebrow mono" style="color:var(--copper-d)">Four jobs we do properly</p>
+  <h2>Drawing sheets, not a service menu.</h2>
+  <p class="sub">Each service gets its own page built around the question a homeowner is actually asking at 6am with no water.</p>
+  <div class="sheets">
+    <article class="sheet feature"><span class="no mono">Sheet 01</span>
+      <h3>JoJo tank &amp; borehole-to-home integration</h3>
+      <p>Tank base, float valves, pressure pump, non-return and backflow protection, then a tidy tie-in to your existing lines.</p>
+      <ul><li>Pressure pumps sized to your fixtures</li><li>Neat trenching, paving and lawn restored</li><li>Backflow preventer so borehole water never reaches the municipal line</li></ul>
+      <a class="more" href="#planner">Size your tank &rarr;</a></article>
+    <article class="sheet"><span class="no mono">Sheet 02</span>
+      <h3>Solar geyser installation &amp; compliance certificates</h3>
+      <p>Install, inspect and certify to the standard your insurer expects.</p>
+      <ul><li>Valves, drip tray and overflow checked</li><li>Certificate of compliance issued per geyser</li><li>Photos of the install for your records</li></ul>
+      <a class="more" href="#coc">What we check &rarr;</a></article>
+    <article class="sheet"><span class="no mono">Sheet 03</span>
+      <h3>Non-invasive leak detection &amp; burst pipe repair</h3>
+      <p>Find it before we cut anything: meter test, listening gear, thermal imaging, then a targeted repair.</p>
+      <ul><li>Fewer broken tiles and floors</li><li>Written finding you can show your insurer</li></ul>
+      <a class="more" href="https://wa.me/27717784875?text=Suspected%20leak%20%E2%80%93%20photo%20of%20my%20water%20meter%20attached">Send meter photo &rarr;</a></article>
+    <article class="sheet"><span class="no mono">Sheet 04</span>
+      <h3>24/7 emergency drain unblocking &amp; maintenance</h3>
+      <p>Blocked drain, overflowing manhole, backed-up kitchen: call, we dispatch.</p>
+      <ul><li>Camera inspection after clearing</li><li>Maintenance plans for complexes and estates</li></ul>
+      <a class="more" href="tel:+27717784875">Call now &rarr;</a></article>
+  </div>
+</div></section>
+
+<section id="planner" class="planner"><div class="wrap">
+  <p class="eyebrow mono" style="color:var(--water)">Outage survival planner</p>
+  <h2>How much water does your house need to get through an outage?</h2>
+  <p class="sub">Joburg's Sandton system has been among the worst hit by outages. Slide to see a starting point for tank size. We confirm on site.</p>
+  <div class="pgrid">
+    <div class="ctl">
+      <div><label for="ppl">People in the house</label><output id="pplO">4</output><input id="ppl" type="range" min="1" max="10" value="4"></div>
+      <div><label for="days">Days you want to cover</label><output id="daysO">3 days</output><input id="days" type="range" min="1" max="7" value="3"></div>
+      <div><label for="use">Usage</label>
+        <select id="use" style="width:100%;padding:12px;font:inherit">
+          <option value="100">Essentials only (drink, cook, flush, wash)</option>
+          <option value="150" selected>Comfortable (+ showers, laundry)</option>
+          <option value="200">Normal (+ garden top-ups)</option></select></div>
+    </div>
+    <div class="result" aria-live="polite">
+      <span class="mono" style="color:var(--copper-d)">Starting recommendation</span>
+      <div class="tankviz"><i id="fill"></i><span id="vol">0 L</span></div>
+      <h3 id="rec"></h3>
+      <p id="why"></p>
+      <p style="margin-top:16px"><a class="btn sm" id="waq" href="#">Get a quote for this setup</a></p>
+      <p class="fine">Planning estimate only, not a design. Real sizing depends on roof space, pump head, fixtures and whether a borehole is feeding the tank.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="coc"><div class="wrap coc">
+  <div>
+    <p class="eyebrow mono" style="color:var(--copper-d)">Compliance, explained</p>
+    <h2>The certificate is only as good as the inspection behind it.</h2>
+    <p class="sub">Insurers can query geyser claims when the install doesn't meet the standard. Here's what gets checked before we sign anything.</p>
+    <div class="note"><b>Honest scope note:</b> certificate coverage differs by installation type (electric vs solar vs heat pump). We tell you up front what can and can't be certified, in writing.</div>
+  </div>
+  <ul class="check">
+    <li>Pressure-control and safety valves present, correctly rated and piped</li>
+    <li>Drip tray and overflow routed to a safe discharge point</li>
+    <li>Vacuum breakers and non-return valves fitted where required</li>
+    <li>Supports and fixings suitable for the cylinder's full weight</li>
+    <li>Pipe insulation and correct pipe materials on hot lines</li>
+    <li>Electrical isolation and earthing noted for the electrician's sign-off</li>
+  </ul>
+</div></section>
+
+<section id="areas"><div class="wrap">
+  <p class="eyebrow mono" style="color:var(--copper-d)">Service area line</p>
+  <h2>Six stops. One plumber who knows the pipework.</h2>
+  <p class="sub">Each stop becomes its own landing page with local housing stock, local water issues and local reviews.</p>
+  <div class="lines">
+    <a class="stop hq" href="#"><i class="dot"></i><b>Chartwell</b><span>Home base &middot; 180 Longleat Ave</span></a>
+    <a class="stop" href="#"><i class="dot"></i><b>Fourways</b><span>Estates, townhouse complexes, older stands</span></a>
+    <a class="stop" href="#"><i class="dot"></i><b>Broadacres</b><span>Smallholdings and new-build estates</span></a>
+    <a class="stop" href="#"><i class="dot"></i><b>Dainfern</b><span>Estate rules, borehole and tank approvals</span></a>
+    <a class="stop" href="#"><i class="dot"></i><b>Bryanston</b><span>Large stands, long pipe runs, boreholes</span></a>
+    <a class="stop" href="#"><i class="dot"></i><b>Sandton</b><span>Complexes and high-demand supply zones</span></a>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2>Questions we get asked at the gate.</h2>
+  <div style="margin-top:28px">
+    <details open><summary>Do I need a certificate of compliance for my geyser?</summary><p>Many insurers expect geyser work to meet SANS 10254 and be signed off by a PIRB-registered plumber. Ask your insurer what they require, and ask us for a certificate per geyser.</p></details>
+    <details><summary>Can I connect a borehole to my house in Johannesburg?</summary><p>Yes, but the City has rules: consent before drilling, and a backflow preventer so borehole water can't contaminate the municipal supply. We handle the plumbing side and tell you what paperwork to check.</p></details>
+    <details><summary>What do you need to quote without visiting?</summary><p>A WhatsApp with two photos, your suburb and what you want done. For leaks, a photo of your water meter helps.</p></details>
+    <details><summary>Do you work on estates and complexes?</summary><p>Yes. Send the body corporate or HOA contact and we handle access and approvals.</p></details>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><h4>Blue Tech Plumbing (Pty) Ltd</h4><p>Johannesburg North plumbing and drain specialists.<br>180 Longleat Ave, Chartwell, Fourways</p></div>
+  <div><h4>Talk to us</h4><p><a href="tel:+27717784875">+27 71 778 4875</a><br><a href="https://wa.me/27717784875">WhatsApp</a><br>24/7 emergency line</p></div>
+  <div><h4>Services</h4><p>JoJo tanks &amp; boreholes<br>Solar geysers &amp; COCs<br>Leak detection<br>Drain unblocking</p></div>
+</div>
+<div class="wrap"><p class="legal">Concept specification prepared for demonstration only. Credentials, ratings and coverage claims shown are placeholders from the brief and must be verified against the PIRB register and Google Business Profile before any real use.</p></div></footer>
+
+<div class="sticky"><a class="btn" href="https://wa.me/27717784875">WhatsApp</a><a class="btn ghost" style="color:#fff;border-color:#fff" href="tel:+27717784875">Call 24/7</a></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const sizes=[1000,2500,5000,10000,20000];
+function calc(){
+  const p=+$('ppl').value,d=+$('days').value,u=+$('use').value;
+  $('pplO').textContent=p;$('daysO').textContent=d+(d>1?' days':' day');
+  const need=p*d*u;
+  const pick=sizes.find(s=>s>=need);
+  const count=pick?1:Math.ceil(need/10000);
+  const size=pick||10000;
+  $('vol').textContent=need.toLocaleString('en-ZA')+' L';
+  $('fill').style.height=Math.min(100,need/100)+'%';
+  $('rec').textContent=count>1?count+' x '+size.toLocaleString('en-ZA')+' L tanks (linked)':size.toLocaleString('en-ZA')+' L tank';
+  $('why').textContent=p+' people x '+u+' L x '+d+' days = '+need.toLocaleString('en-ZA')+' L. Pair it with a pressure pump so showers and taps feel normal, not like a trickle.';
+  $('waq').href='https://wa.me/27717784875?text='+encodeURIComponent('Hi Blue Tech, quote please for a '+$('rec').textContent+' + pump ('+p+' people, '+d+' days). Suburb: ');
+}
+['ppl','days','use'].forEach(i=>$(i).addEventListener('input',calc));calc();
+</script>
+</body>
+</html>
